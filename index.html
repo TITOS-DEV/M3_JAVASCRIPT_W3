@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Notas</title>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <h1 class="text-center p-3">Lista de Notas</h1>
+                <p>En esta página encontrarás una lista organizada de notas que te permitirá consultar, <br>
+                     revisar y gestionar información de forma rápida y sencilla. Cada nota está pensada para facilitar el seguimiento <br>
+                     de ideas, recordatorios o contenidos importantes.</p>
+            </div>
+            <div class="col-md-12">
+                <input id="input" class="form form-control mx-auto w-50 p-3" type="text" placeholder="Ingresa una nueva nota...">
+            </div>
+            <div class="col-md-12 text-center">
+                <button id="button" class="boton p-3 m-3">Agregar nueva nota</button>
+            </div>
+            <div class="col-md-12 w-50 mx-auto">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Nota</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista_Notas">
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

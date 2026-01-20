@@ -1,0 +1,25 @@
+h1{
+    font-weight: bolder;
+    color: blueviolet;
+    font-family: sans-serif;
+}
+
+p{
+    font-family: sans-serif;
+    color: blueviolet;
+    align-items: center;
+    text-align: center;
+}
+
+input{
+    align-items: center;
+    text-align: center;
+}
+
+
+.boton{
+    background-color: blueviolet;
+    color: #ffff;
+    border: none;
+    border-radius: 5vh;
+}
